@@ -1,1 +1,1 @@
-Welcome to the warberry wiki!
+Welcome to the WarBerry Installer wiki!
