@@ -1,7 +1,7 @@
 #### Note for SSH
 
 In newer versions of Raspbian Jesse:
-SSH access has been disabled by default.  If you are running a headless install, you can add any file named 'ssh' to the root of the SD card to temporarily enable it.  That allows you to access raspi-config via SSH after the initial boot. 
+SSH access has been disabled by default.  If you are running a headless install, you can add any file named 'ssh' to the root of the SD card to temporarily enable it.  That allows you to access raspi-config via SSH after the initial boot. I prefer to use "ssh.txt".
 
 #### Raspberry Pi Config
 
